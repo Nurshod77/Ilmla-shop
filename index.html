@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ilmla Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 class="title">Ilmla Shop</h1>
+    
+    <div class="main-container">
+        <div class="products-section">
+            <h2>Mahsulotlar</h2>
+            <div id="loading" class="loading">Mahsulotlar yuklanmoqda...</div>
+            <div id="products" class="products-grid"></div>
+        </div>
+        
+        <aside class="cart-section">
+            <h2>Savatcha</h2>
+            <div id="cart-items" class="cart-items"></div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Jami: </span>
+                    <span id="cart-total-price">$0.00</span>
+                </div>
+            </div>
+        </aside>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
